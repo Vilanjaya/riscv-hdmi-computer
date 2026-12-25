@@ -2,3 +2,7 @@
 *.load binary
 *.fs binary
 *.png binary
+
+# GitHub language labels: .fs is an FPGA file here, not F#
+*.fs linguist-detectable=false
+*.v linguist-language=Verilog
