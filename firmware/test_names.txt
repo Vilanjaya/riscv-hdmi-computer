@@ -1,0 +1,50 @@
+add
+sub
+sll
+slt
+sltu
+xor
+srl
+sra
+or
+and
+addi
+slti
+sltiu
+xori
+ori
+andi
+slli
+srli
+srai
+beq
+bne
+blt
+bge
+bltu
+bgeu
+lb
+lbu
+lh
+lhu
+lw
+sb
+sh
+sw
+lui
+auipc
+jal
+jalr
+x0 and fence
+all registers
+random 1
+random 2
+random 3
+random 4
+screen characters
+screen mixed
+screen scroll 1
+screen scroll 17
+screen scroll 29
+screen rewrite
+screen corners
